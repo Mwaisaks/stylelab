@@ -6,3 +6,5 @@ Append one line per decision: ID, date, decision, reason.
 - D3, 20 Dec: Garment images from free licensed stock, recorded in a manifest with source, author and licence.
 - D4, 20 Dec: English first; Kiswahili later.
 - D5, 20 Dec: Learners need no email. Solo mode is the default; classes are optional. Classes are for adults only.
+- D6, 20 Dec: Tests use Vitest with React Testing Library and jsdom, per the Next.js guide. Reason: AGENTS.md names Vitest; minimal setup for component and unit tests.
+- D7, 20 Dec: Coding agent is Freebuff only until further notice. Antigravity is installed but not used as an agent for now.
