@@ -1,0 +1,6 @@
+#!/bin/sh
+# Rejects any co-author trailer. Enable with: git config core.hooksPath .githooks
+if grep -qiE '^[[:space:]]*co-authored-by:' "$1"; then
+  echo "Commit rejected: remove the Co-authored-by line (project rule: no co-author trailers)." >&2
+  exit 1
+fi
