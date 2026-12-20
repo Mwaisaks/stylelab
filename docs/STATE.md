@@ -6,8 +6,8 @@ Last updated: 20 Dec 2026, after T0.
 ## Done
 - Starter kit copied into the project root; PRD and TRD in docs/PRD.md and docs/TRD.md.
 - Commit hook enabled (git config core.hooksPath .githooks); rejects Co-authored-by lines.
-- Public repo created: https://github.com/Mwaisaks/stylelab. Kit and docs pushed.
-- T0: Vitest 5 + React Testing Library + jsdom installed. Scripts dev, typecheck, lint, test added. Minimal page test passes. CI workflow .github/workflows/ci.yml runs lint, typecheck and test. .env.example present; .env.local ignored by git.
+- Public repo created: https://github.com/Mwaisaks/stylelab. Kit, docs and T0 pushed. CI passes.
+- T0: Vitest 5 + React Testing Library + jsdom installed. Scripts dev, typecheck, lint, test added (typecheck runs next typegen first, so CI works on a fresh checkout). Minimal page test passes. CI workflow .github/workflows/ci.yml runs lint, typecheck and test. .env.example present; .env.local ignored by git.
 
 ## In progress
 - Nothing.
