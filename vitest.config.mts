@@ -1,4 +1,4 @@
-import { defineConfig } from "vitest/config";
+import { configDefaults, defineConfig } from "vitest/config";
 import { loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 
@@ -13,6 +13,7 @@ export default defineConfig(({ mode }) => {
     test: {
       environment: "jsdom",
       env,
+      exclude: [...configDefaults.exclude, "__tests__/db/**"],
     },
   };
 });

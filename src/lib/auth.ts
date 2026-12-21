@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 export type Teacher = {
   id: string;
   name: string;
-  createdAt: string;
+  created_at: string;
 };
 
 export async function getTeacher(): Promise<Teacher | null> {
@@ -16,7 +16,7 @@ export async function getTeacher(): Promise<Teacher | null> {
 
   const { data } = await supabase
     .from("teachers")
-    .select("id, name, createdAt")
+    .select("id, name, created_at")
     .eq("id", user.id)
     .maybeSingle();
 
