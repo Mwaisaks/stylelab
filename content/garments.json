@@ -1,0 +1,22 @@
+[
+  {
+    "id": "top-teal",
+    "title": "Deep teal long-sleeve blouse",
+    "category": "top",
+    "colour": "deep teal",
+    "image": "/garments/top-teal.svg",
+    "sourceUrl": "https://github.com/Mwaisaks/stylelab/blob/main/public/garments/top-teal.svg",
+    "author": "StyleSchool (original illustration)",
+    "licence": "CC0-1.0"
+  },
+  {
+    "id": "top-rust",
+    "title": "Rust long-sleeve blouse",
+    "category": "top",
+    "colour": "rust",
+    "image": "/garments/top-rust.svg",
+    "sourceUrl": "https://github.com/Mwaisaks/stylelab/blob/main/public/garments/top-rust.svg",
+    "author": "StyleSchool (original illustration)",
+    "licence": "CC0-1.0"
+  }
+]

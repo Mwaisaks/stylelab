@@ -1,0 +1,43 @@
+{
+  "id": "lesson-1",
+  "title": "Colour and your skin tone",
+  "minutes": 4,
+  "steps": [
+    {
+      "type": "text",
+      "text": "Colour near your face changes how your skin looks. Some colours make your skin look even and bright. Others make it look tired or grey. This is not about good or bad skin. It is about how colour and skin tone work together."
+    },
+    {
+      "type": "text",
+      "text": "Skin tone has two parts. The first is depth: light, medium or deep. The second is undertone: warm, cool or neutral. Undertone is the quiet colour under the skin. Warm undertones lean golden or olive. Cool undertones lean pink or blue. Neutral undertones sit between the two."
+    },
+    {
+      "type": "text",
+      "text": "You can check your undertone in daylight. Look at the veins on the inside of your wrist. Greenish veins often mean a warm undertone. Bluish or purple veins often mean a cool undertone. If you cannot tell, you are likely neutral. Gold or silver jewellery gives another clue: gold looks better on warm skin, silver on cool skin."
+    },
+    {
+      "type": "image",
+      "image": "/garments/top-teal.svg",
+      "alt": "Deep teal long-sleeve blouse on a plain light background"
+    },
+    {
+      "type": "text",
+      "text": "Now think about contrast. Contrast is the difference between your skin and the colour you wear. Deep skin with deep eyes and hair often looks strong in clear, rich colours. Lighter skin with soft features often looks strong in softer, muted colours. This is a guide, not a rule. Try colours near your face and look in daylight."
+    },
+    {
+      "type": "text",
+      "text": "One easy habit: hold the garment under your chin in daylight. If your face looks even and awake, the colour works near your face. If your face looks grey or the colour seems to wear you, move that colour to trousers, a skirt or a bag. Keep it in your look, away from your face."
+    }
+  ],
+  "scenario": "You are getting ready for a daytime interview. You like the same blouse in two colours: deep teal and rust. Pick the colour you would wear near your face, and say why, using your undertone and contrast.",
+  "garmentIds": ["top-teal", "top-rust"],
+  "rubric": {
+    "criteria": [
+      "Compares the colour choice with skin undertone (warm, cool or neutral).",
+      "Gives one reason based on contrast or how the colour looks near the face.",
+      "Talks only about colour, face and occasion, never about the body.",
+      "Names a next step, such as checking the colour in daylight or trying the other option."
+    ]
+  },
+  "reviewerNotes": "Draft outline for lesson 1. Pending review by a styling practitioner. Keep all language on colour, contrast and occasion. Avoid words that judge the body or promise a shape change."
+}

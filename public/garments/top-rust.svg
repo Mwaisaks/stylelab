@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Rust long-sleeve blouse, flat lay">
+  <rect width="800" height="1000" fill="#f5f3ef"/>
+  <path d="M 400 250 L 310 185 L 240 215 L 120 470 L 175 520 L 262 325 L 262 830 L 538 830 L 538 325 L 625 520 L 680 470 L 560 215 L 490 185 Z" fill="#b4532a"/>
+  <path d="M 310 185 L 400 250 L 490 185 L 490 168 L 400 200 L 310 168 Z" fill="#964422"/>
+  <path d="M 262 325 L 262 830" stroke="#964422" stroke-width="4" fill="none"/>
+  <path d="M 538 325 L 538 830" stroke="#964422" stroke-width="4" fill="none"/>
+  <g fill="#f0c3a8">
+    <circle cx="400" cy="370" r="11"/>
+    <circle cx="400" cy="460" r="11"/>
+    <circle cx="400" cy="550" r="11"/>
+    <circle cx="400" cy="640" r="11"/>
+    <circle cx="400" cy="730" r="11"/>
+  </g>
+</svg>

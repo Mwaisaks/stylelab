@@ -1,7 +1,7 @@
 # State (handoff note)
 Update this at the end of every session. Keep it under one page.
 
-Last updated: 21 Dec 2026, after T1 (reworked to the strict spec).
+Last updated: 22 Dec 2026, after T2 (lesson content and garments).
 
 ## Done
 - Starter kit copied into the project root; PRD and TRD in docs/PRD.md and docs/TRD.md.
@@ -12,21 +12,23 @@ Last updated: 21 Dec 2026, after T1 (reworked to the strict spec).
 - T1 helpers: src/lib/supabase/browser.ts (browser client), src/lib/supabase/server.ts (server client with teacher cookies), src/lib/supabase/admin.ts (service role client, server-only), src/lib/auth.ts (getTeacher).
 - T1 teacher auth: plain login page at /teacher/login (magic link and Google), auth callback route /auth/callback, sign-out server action. No dashboard.
 - T1 seed: scripts/seed.mts (`npm run seed`, service role) creates demo teacher demo.teacher@styleschool.test (password StyleSchool-demo-2026, override with DEMO_TEACHER_PASSWORD) with the admin API, class code DEMO01, six learners with fictional nicknames, and a week of progress and xp_events. Safe to run twice. Seed ran on the hosted project.
-- T1 tests: `npm run test:db` (vitest.db.config.mts) runs __tests__/db/rls.db.test.ts against the hosted project and passed (5 tests): teacher A reads own class; teacher A cannot read teacher B's class, learners or progress; anon client reads nothing from every table; duplicate xp_events row fails; seed script is idempotent. The test creates and removes its own test teachers with the admin API. `npm test` excludes these tests, so CI needs no secrets.
-- Checks last run: lint, typecheck and `npm test` pass (1 page test); `npm run test:db` passes (5 tests).
+- T1 tests: `npm run test:db` (vitest.db.config.mts) runs __tests__/db/rls.db.test.ts against the hosted project and passed (5 tests). `npm test` excludes these tests, so CI needs no secrets.
+- T2: Lesson schema and loader in src/lib/content.ts (types Lesson and Garment, parseLesson, parseGarments, getLesson, getGarment, getGarments, listLessonIds). No new dependencies (hand-written validation, D18). Lesson 1 file content/lessons/lesson-1.json (id lesson-1, "Colour and your skin tone", 4 minutes, 6 steps with one image step, scenario, garmentIds top-teal and top-rust, 4 rubric criteria, reviewerNotes; no body-shaming words in learner copy). Garment manifest content/garments.json with fields id, title, category, colour, image, sourceUrl, author, licence. Two original flat-lay SVG blouses in public/garments/ (top-teal.svg, top-rust.svg), CC0-1.0 (D17). Tests in __tests__/content.test.ts (9 tests): lesson 1 loads, references existing garments, learner copy has no banned words, licence test fails if any garment lacks or has an empty licence, image files exist, invalid lesson and garment data are rejected.
+- Checks last run: typecheck, lint and `npm test` all pass (10 tests, 2 files).
 
 ## In progress
 - Nothing.
 
 ## Next
-- T2 in docs/TASKS.md (lesson content and garments).
+- T3 in docs/TASKS.md (photo gate).
 
 ## Blockers and open items
 - Hackathon API key requested; arrives within about 24 hours of 20 Dec. Until then use the free-account key, sparingly.
-- Reviewer feedback on the lesson outline pending.
+- Reviewer feedback on the lesson outline pending. Lesson 1 content is a draft.
 - Google sign-in left to Phenny: enable Google in Supabase Auth > Providers with a Google OAuth Client ID and Secret; callback URL in Google Cloud is https://firlnvuusbzbdigtzjqg.supabase.co/auth/v1/callback. Add http://localhost:3000/auth/callback and the Vercel URL to Supabase Auth > URL Configuration. Email link works by default.
 - Setup left to do by Phenny: run `vercel login` (the saved token is not valid). CI has no Supabase secrets, so the database test is not run there; add them as GitHub secrets later if you want it in CI.
 - Any new migration still has to be applied by hand in the Supabase SQL editor (D12).
+- T2 garment images are vector illustrations, not photos. Swap to licensed stock photos later through the same manifest if Clothsy try-on needs photos (D17).
 
 ## Files touched last session
 - copied: GEMINI.md, .env.example, .antigravityignore, .githooks/commit-msg, docs/*
@@ -35,3 +37,5 @@ Last updated: 21 Dec 2026, after T1 (reworked to the strict spec).
 - changed: package.json, package-lock.json, docs/STATE.md, docs/DECISIONS.md
 - T1 created: supabase/migrations/0001_init.sql, src/lib/supabase/browser.ts, src/lib/supabase/server.ts, src/lib/supabase/admin.ts, src/lib/auth.ts, src/app/auth/callback/route.ts, src/app/teacher/login/page.tsx, src/app/teacher/login/actions.ts, scripts/seed.mts, __tests__/db/rls.db.test.ts, vitest.db.config.mts
 - T1 changed: vitest.config.mts (loads .env.local into tests, excludes __tests__/db), package.json, package-lock.json, docs/STATE.md, docs/DECISIONS.md
+- T2 created: content/lessons/lesson-1.json, content/garments.json, public/garments/top-teal.svg, public/garments/top-rust.svg, src/lib/content.ts, __tests__/content.test.ts
+- T2 changed: docs/STATE.md, docs/DECISIONS.md
